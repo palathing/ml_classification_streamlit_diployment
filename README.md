@@ -1,0 +1,2 @@
+# ml_classification_streamlit_diployment
+Deployment of clasiffication model
